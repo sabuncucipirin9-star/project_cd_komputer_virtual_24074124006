@@ -6,9 +6,6 @@ Computer Vision lengkap: **Image Enhancement → Edge Detection → Deep
 Learning (CNN) → Aplikasi Interaktif**, dibuat untuk tugas UAS mata
 kuliah Pengolahan Citra Digital.
 
-> Laporan lengkap (metodologi, hasil, evaluasi model) ada di file
-> `Laporan_UAS.docx` pada repo ini.
-
 ## Demo
 
 Tekan `v` saat aplikasi berjalan untuk melihat jendela *Pipeline
