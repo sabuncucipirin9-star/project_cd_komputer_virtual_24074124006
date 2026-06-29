@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+gesture_dataset/*/*.jpg
+gesture_dataset/*/*.jpeg
+gesture_dataset/*/*.png
+
+# Font pihak ketiga (opsional)
+fonts/*.ttf
+fonts/*.otf
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+*.swp
